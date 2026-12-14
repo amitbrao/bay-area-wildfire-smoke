@@ -11,8 +11,7 @@ This project combines two free government data sources:
 Together they pick out the days when wildfire smoke, rather than traffic or fireplaces, made the air
 dirty.
 
-It includes an **interactive Streamlit dashboard** (`app.py`) that can be hosted for free; see
-[The dashboard](#the-dashboard) below.
+**[▶ Open the interactive dashboard](https://santa-clara-smoke.streamlit.app/)** · built with Streamlit and Plotly
 
 ![Daily PM2.5 timeline](reports/figures/timeline.png)
 
@@ -133,7 +132,7 @@ has a slider to make the "above normal" rule stricter.
 
 ## The dashboard
 
-The Streamlit app (`app.py`) has six tabs:
+The Streamlit app (`app.py`) is live at **[santa-clara-smoke.streamlit.app](https://santa-clara-smoke.streamlit.app/)**. It has six tabs:
 
 - **Timeline:** zoom into any fire season.
 - **Year by year:** smoke days, how much smoke added to each year's average, and days in each Air
@@ -165,7 +164,7 @@ python scripts/download_epa.py     # EPA daily PM2.5 + county AQI, 2010-2024 (~1
 python scripts/download_smoke.py   # NOAA smoke maps for ~1,300 candidate days (~10 minutes)
 ```
 
-### Free hosting on Streamlit Community Cloud
+### Hosting it yourself on Streamlit Community Cloud (free)
 
 1. Sign in at [share.streamlit.io](https://share.streamlit.io) with this GitHub account.
 2. Click **Create app**, then choose this repository, the `main` branch, and `app.py`.
