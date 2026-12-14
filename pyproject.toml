@@ -1,0 +1,28 @@
+[project]
+name = "bay-area-smoke"
+version = "0.1.0"
+description = "How wildfire smoke has changed air quality in Santa Clara County, 2010-2024."
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=1.26",
+  "pandas>=2.1",
+  "matplotlib>=3.8",
+  "plotly>=5.24",
+  "streamlit>=1.68",
+  "pyshp>=2.3",
+  "shapely>=2.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

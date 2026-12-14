@@ -1,0 +1,53 @@
+{
+  "days_with_data": 5450,
+  "years": [
+    2010,
+    2024
+  ],
+  "smoke_days": 211,
+  "heavy_smoke_days": 45,
+  "smoke_days_share_pct": 3.871559633027523,
+  "days_over_24h_standard": 37,
+  "days_over_24h_standard_on_smoke_days": 31,
+  "mean_pm25_smoke_days": 22.983807266982616,
+  "mean_pm25_other_days": 7.98974677101228,
+  "smoke_days_aug_to_nov_pct": 79.62085308056872,
+  "worst_episode": {
+    "start": "2018-11-08",
+    "end": "2018-11-20",
+    "days": 12,
+    "peak_pm25": 118.5,
+    "peak_date": "2018-11-15"
+  },
+  "worst_year_by_smoke_added": {
+    "year": 2020,
+    "smoke_added": 3.3454234972677606,
+    "smoke_share_pct": 29.653496618519345
+  },
+  "periods": {
+    "split_year": 2017,
+    "years_before": [
+      2010,
+      2016
+    ],
+    "years_after": [
+      2017,
+      2024
+    ],
+    "smoke_days_per_year_before": 3.2857142857142856,
+    "smoke_days_per_year_after": 23.5,
+    "smoke_added_before": 0.05622716110666356,
+    "smoke_added_after": 1.0513502303074143,
+    "annual_mean_before": 8.515925809551343,
+    "annual_mean_after": 8.613857201829493,
+    "annual_mean_without_smoke_before": 8.45969864844468,
+    "annual_mean_without_smoke_after": 7.562506971522078
+  },
+  "official_aqi": {
+    "unhealthy_for_sensitive_or_worse_days": 118,
+    "of_which_smoke_days": 55,
+    "of_which_ozone_days": 54,
+    "unhealthy_or_worse_days": 27,
+    "unhealthy_or_worse_on_smoke_days": 22
+  }
+}
